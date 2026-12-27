@@ -1,12 +1,6 @@
-# Lampminder（星火计划）
+# 星火计划
 
-**Lampminder** 的中文名是“星火计划”。这是一个只读的 DSH 插件，注册工具 `worthy_projects`，用来找**低关注、仍在维护、存在具体开放 Issue** 的 GitHub 仓库。它返回证据和可解释评分，供人决定是否进一步阅读和跟进。
-
-`Lampminder` 取“照看微光的人”之意：有些项目仍然亮着，只是需要有人照看。英文界面显示为 **Lampminder**，中文界面显示为 **星火计划**。为兼容已安装配置，包名仍为 `dsh-plugin-worthy-projects`，工具名仍为 `worthy_projects`。
-
-插件页里提供“星火计划设置 / Lampminder settings”卡片，可以直接修改和保存发现规则、扫描参数与高级选项，无需编辑 YAML。
-
-GitHub 仓库：<https://github.com/YV3507/dsh-Lampminder>
+这是一个只读的 DSH 插件，注册工具 `worthy_projects`，用来找**低关注、仍在维护、存在具体开放 Issue** 的 GitHub 仓库。它返回证据和可解释评分，供人决定是否进一步阅读和跟进。
 
 它不会克隆仓库、安装依赖、运行代码、评论 Issue、创建 Fork 或提交 PR，也不调用模型。
 
