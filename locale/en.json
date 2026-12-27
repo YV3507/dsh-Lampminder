@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Lampminder",
+    "description": "A quiet helper for the lights still on in open source. Adds the read-only worthy_projects tool for finding low-visibility, maintained GitHub repositories with a concrete open issue worth helping with, plus its settings card on this plugin page. It reads public GitHub data and never edits code or posts to GitHub. Configure a GitHub token in DSH credentials before using it."
+  }
+}

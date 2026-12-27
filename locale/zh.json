@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "星火计划",
+    "description": "添加只读工具 worthy_projects，寻找低关注、仍在维护且有待解决 Issue 的 GitHub 项目，并在本插件页提供设置卡片。它只读取公开 GitHub 数据，不修改代码，也不向 GitHub 发布内容。使用前需在 DSH 凭据中配置 GitHub 令牌。"
+  }
+}

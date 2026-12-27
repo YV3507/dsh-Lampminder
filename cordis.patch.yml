@@ -1,0 +1,5 @@
+- insert:
+    - id: worthy-projects
+      name: 'dsh-plugin-worthy-projects'
+      config:
+        tokenRef: GITHUB_TOKEN
