@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-worthy-projects",
-  "version": "0.2.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Lampminder — a quiet helper for the lights still on in open source. Finds low-visibility, maintained GitHub repositories with a concrete open issue worth helping with.",
   "repository": {
@@ -12,7 +12,7 @@
   "license": "UNLICENSED",
   "engines": {
     "node": ">=22.12.0",
-    "dsh": "^0.4.0-rc.1"
+    "dsh": "^0.4.0-alpha.1"
   },
   "exports": {
     ".": "./index.js",

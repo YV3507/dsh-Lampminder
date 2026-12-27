@@ -6,7 +6,9 @@
 
 ## 安装与凭据
 
-目标是 DSH `0.4.0-rc.1` 或兼容的 0.4 版本，运行时 Node.js 为 `22.12.0` 以上。插件依赖 `@deepseek-ai/schemastery`；从工作区安装或开发时先执行：
+要求 DSH `^0.4.0-alpha.1`，即 `0.4.0-alpha.1` 及以上、低于 `0.5.0` 的 0.4 版本，运行时 Node.js 为 `22.12.0` 以上。当前在 `0.4.0-rc.1` 上运行验证；`0.4.0-alpha.1` 的工具注册、`Config` 实时字段、`configForms` 和 `plugins.bundle.config` 接口已核对一致。0.3 线尚未纳入：0.4 的公告列出了插件工具调用/前端接口的破坏性变化，需要在旧版本上实际运行验证后再放宽。
+
+插件依赖 `@deepseek-ai/schemastery`；从工作区安装或开发时先执行：
 
 ```powershell
 pnpm install --ignore-scripts
