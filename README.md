@@ -1,8 +1,5 @@
 # 星火计划
 
-[![CI](https://github.com/YV3507/dsh-Lampminder/actions/workflows/ci.yml/badge.svg)](https://github.com/YV3507/dsh-Lampminder/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-
 这是一个只读的 DSH 插件，注册工具 `worthy_projects`，用来找**低关注、仍在维护、存在具体开放 Issue** 的 GitHub 仓库。它返回证据和可解释评分，供人决定是否进一步阅读和跟进。
 
 它不会克隆仓库、安装依赖、运行代码、评论 Issue、创建 Fork 或提交 PR，也不调用模型。
