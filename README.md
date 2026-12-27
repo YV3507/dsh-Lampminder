@@ -1,5 +1,8 @@
 # 星火计划
 
+[![CI](https://github.com/YV3507/dsh-Lampminder/actions/workflows/ci.yml/badge.svg)](https://github.com/YV3507/dsh-Lampminder/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 这是一个只读的 DSH 插件，注册工具 `worthy_projects`，用来找**低关注、仍在维护、存在具体开放 Issue** 的 GitHub 仓库。它返回证据和可解释评分，供人决定是否进一步阅读和跟进。
 
 它不会克隆仓库、安装依赖、运行代码、评论 Issue、创建 Fork 或提交 PR，也不调用模型。
@@ -159,10 +162,23 @@ Token 不在状态文件中。缓存里可能包含公开仓库、Issue、README
 安装依赖后，测试使用确定性的模拟 GitHub 客户端，不访问网络：
 
 ```powershell
-pnpm install --ignore-scripts
-node --test --test-isolation=none
+pnpm install --frozen-lockfile --ignore-scripts
+pnpm run check
+pnpm test
 ```
 
-测试覆盖发现规则、评分、缓存续跑、GitHub 请求、Host `Config` 实时字段、Client 页面注册和设置保存接口。本机 DSH 的受限 shell 里，Node 测试运行器默认的子进程模式可能被 Windows 沙箱拦住，因此脚本使用同进程隔离模式。普通开发环境也可以使用 `node --test`。
+测试覆盖发现规则、评分、缓存续跑、GitHub 请求、Host `Config` 实时字段、Client 页面注册和设置保存接口。CI 会在 Node.js 22 和 24、Ubuntu 和 Windows 上运行这些检查。在受限的 DSH Windows 沙箱里，`node --test` 的子进程可能被拦截；可在普通终端或 CI 中运行，或仅在 Node.js 24 下临时使用 `node --test --test-isolation=none`。
 
 Host 入口导出 `Config`（全部为 `volatile` 字段），运行时每次工具调用都会重新读取当前值；Client 在 `plugins.bundle.config` 注册 Lampminder（中文界面为“星火计划”）的设置卡片。`pnpm-workspace.yaml` 使用 hoisted 链接模式，确保通过本地 link 安装时 `@deepseek-ai/schemastery` 能从工作区依赖中解析。
+
+## 贡献
+
+欢迎报告问题、补充测试和改进发现规则。提交前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，并通过 `pnpm run check` 和 `pnpm test`。
+
+## 安全
+
+请不要在公开 Issue 中粘贴 GitHub Token、凭据文件或私有仓库信息。漏洞报告方式见 [SECURITY.md](SECURITY.md)。
+
+## 许可证
+
+本项目使用 [MIT License](LICENSE)，版权归 YV3507 所有。

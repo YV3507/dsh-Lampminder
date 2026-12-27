@@ -1,15 +1,26 @@
 {
   "name": "dsh-plugin-worthy-projects",
   "version": "0.1.1",
-  "private": true,
   "description": "Lampminder — a quiet helper for the lights still on in open source. Finds low-visibility, maintained GitHub repositories with a concrete open issue worth helping with.",
+  "author": "YV3507 (https://github.com/YV3507)",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "github",
+    "open-source",
+    "lampminder"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/YV3507/dsh-Lampminder.git"
   },
   "homepage": "https://github.com/YV3507/dsh-Lampminder#readme",
+  "bugs": {
+    "url": "https://github.com/YV3507/dsh-Lampminder/issues"
+  },
   "type": "module",
-  "license": "UNLICENSED",
   "engines": {
     "node": ">=22.12.0",
     "dsh": "^0.4.0-alpha.1"
@@ -28,10 +39,11 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
-    "test": "node --test --test-isolation=none",
+    "test": "node --test",
     "check": "node --check index.js && node --check client.js && node --check src/analysis.js && node --check src/config.js && node --check src/finder.js && node --check src/github.js && node --check src/format.js && node --check src/store.js && node --check src/tool.js && node --check src/schema.js && node --check src/runtime.js"
   },
   "dsh": {
